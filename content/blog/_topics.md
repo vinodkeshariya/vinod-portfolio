@@ -14,7 +14,7 @@ Pillars: ai-for-business, ai-development, web-development, honest-takes
 - [x] ai-for-business | What It Really Takes to Add an AI Chatbot to Your Website | for business owners: what a chatbot can answer, what you need to provide, the build process, what affects time and cost
 - [x] ai-for-business | 5 AI Features a Small Business Website Can Actually Use | practical features (AI search, Q&A on your content, content assistant, smart forms), who each one suits, what to skip
 - [x] ai-development | Claude Code on a Real Next.js Project: My Workflow | how Claude Code helps understand a codebase, build components and debug — and how I review its output
-- [ ] web-development | WordPress to Next.js Migration: A Checklist That Protects Your SEO | content, images, URLs and redirects, SEO metadata, Sanity setup — the steps in order
+- [x] web-development | WordPress to Next.js Migration: A Checklist That Protects Your SEO | content, images, URLs and redirects, SEO metadata, Sanity setup — the steps in order
 - [ ] honest-takes | "Built With AI" vs "Built by a Developer Using AI": What Clients Should Know | the difference in quality, ownership, security and maintenance
 - [ ] ai-for-business | AI Search on Your Website: Helping Visitors Find Answers Faster | how AI-powered search and Q&A on your own content works, and when a normal search is enough
 - [ ] web-development | Sanity CMS or WordPress for a Small Business Website? | honest comparison: editing, speed, maintenance, cost of change — when each one fits
